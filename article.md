@@ -323,7 +323,7 @@ This lets screws not bottom out before applying target clamping pressure (30~40 
 
 [![Repasting RTX 3090 Zotac Trinity](https://img.youtube.com/vi/VjZfqd2q-iE/maxresdefault.jpg)](https://www.youtube.com/watch?v=VjZfqd2q-iE)   
 
-### 🔗 Honeywell PTM7950| Qty<br>(max) | Item | Cost (€)<br>+ Ship. | Store<br>Page
+### 🔗 Honeywell PTM7950
 
 [How to apply **Honeywell PTM7950**?](https://help.moddiy.com/en/article/how-to-apply-honeywell-ptm7950-bm6825/)
 
