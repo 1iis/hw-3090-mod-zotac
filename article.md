@@ -250,7 +250,7 @@ Place on all 12 front VRAM chips + small Junction at the top (near white fan hea
 
 Aim for an exact 26mm x 24mm rectangle (slightly larger rather than smaller).
 
-![Cut PTM7950 1](/img/2619.7.0410.png) | ![Cut PTM7950 2](2619.7.0411.png)
+![Cut PTM7950 1](/img/2619.7.0410.png) | ![Cut PTM7950 2](/img/2619.7.0411.png)
 ---|---
 
 ### Apply PTM7950 on GPU die 📐
