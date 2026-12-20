@@ -182,7 +182,7 @@ See [Fans](#fans) section above for a discussion about choosing 120mm fans. The 
 | 1 | Polyimide (Kapton) Tape | 9.99 | [Ali](https://www.aliexpress.com/item/1005009367219178.html) |✅|
 | 1 | Embroidery scissors | 6.09 | [Ali](https://www.aliexpress.com/item/1005010744511928.html) |✅|
 ||| **TOTAL** |
-| **1~2** | **RTX 3090 Zotac Complete Thermal Mod** | **172.32** |✅|
+| **1~2** | **RTX 3090 Zotac Complete Thermal Mod** | **172.32** ||✅|
 
 We have spare material for another full mod (in 3-5 years) or another GPU.*
 
