@@ -2,11 +2,11 @@
 
 > Demonstrated on a Zotac RTX 3090 Trinity
 
-See [Step-by-step Guide](#_f1d4cae9) if you already have [all supplies](#_39647231).
+See [Step-by-step Guide](#-step-by-step) if you already have [all supplies](#-bill-of-materials-summary).
 
 #### ⚠️ MEASURE first
 
-Start by taking the [BEFORE measurements](#_8d2562db) if you want to measure T° delta (how well the overhaul worked).
+Start by taking the [BEFORE measurements](#-expected-results) if you want to measure T° delta (how well the overhaul worked).
 
 ## Overview
 
@@ -85,7 +85,7 @@ Recommended:
 
 - [**Arctic P12 Pro PST**](https://www.arctic.de/us/P12-Pro-PST/ACFAN00306A) (successor of the P12 Max)
 
-**Best performance**: \~\$**12**, best perf, loud at full speed (rather silent until 50\~60% or so)
+**Best performance**: \~\$**12**, best perf, loud at full speed (rather s_39647231ilent until 50\~60% or so)
 
 - [**Noctua NF-A12x25 G2 PWM**](https://www.noctua.at/en/products/nf-a12x25-g2-pwm) | *Note: the SKU [**Sx2-PP**](https://www.noctua.at/en/products/nf-a12x25-g2-pwm-sx2-pp) is a pack of two starting at ~\$65.*
 
