@@ -2,7 +2,7 @@
 
 > Demonstrated on a Zotac RTX 3090 Trinity
 
-See [Step-by-step Guide](#-step-by-step) if you already have [all supplies](#-bill-of-materials-summary).
+See [Step-by-step Guide](#-step-by-step-guide) if you already have [all supplies](#-bill-of-materials-summary).
 
 #### ⚠️ MEASURE first
 
