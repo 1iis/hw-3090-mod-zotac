@@ -323,7 +323,7 @@ This lets screws not bottom out before applying target clamping pressure (30~40 
 
 [![Repasting RTX 3090 Zotac Trinity](https://img.youtube.com/vi/VjZfqd2q-iE/maxresdefault.jpg)](https://www.youtube.com/watch?v=VjZfqd2q-iE)   
 
-### 🔗 Honeywell PTM7950
+### 🔗 Honeywell PTM7950| Qty<br>(max) | Item | Cost (€)<br>+ Ship. | Store<br>Page
 
 [How to apply **Honeywell PTM7950**?](https://help.moddiy.com/en/article/how-to-apply-honeywell-ptm7950-bm6825/)
 
@@ -345,7 +345,7 @@ Measure before / after / in 6 months.
 
 # Appendix
 
-## VRAM Thermal Pad Height per brand/SKU| Qty<br>(max) | Item | Cost (€)<br>+ Ship. | Store<br>Page
+## VRAM Thermal Pad Height per brand/SKU
 
 > src: https://search.brave.com/search?q=thermal+pads+height+for+rtx+3090+front+and+back&conversation=09100d530fc9b9e982e22c56903df607bbe7&summary=1
 
