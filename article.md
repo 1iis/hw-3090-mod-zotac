@@ -182,7 +182,7 @@ See [Fans](#fans) section above for a discussion about choosing 120mm fans. The 
 | 1 | Polyimide (Kapton) Tape | 9.99 | [Ali](https://www.aliexpress.com/item/1005009367219178.html) |✅|
 | 1 | Embroidery scissors | 6.09 | [Ali](https://www.aliexpress.com/item/1005010744511928.html) |✅|
 ||| **TOTAL** |
-| **1~2** | **RTX 3090 Zotac Complete Thermal Mod** | **172.32** |
+| **1~2** | **RTX 3090 Zotac Complete Thermal Mod** | **172.32** |✅|
 
 We have spare material for another full mod (in 3-5 years) or another GPU.*
 
@@ -345,7 +345,28 @@ Measure before / after / in 6 months.
 
 # Appendix
 
-## VRAM Thermal Pad Height per brand/SKU
+## VRAM Thermal Pad Height per brand/SKU| Qty<br>(max) | Item | Cost (€)<br>+ Ship. | Store<br>Page
+|---|---|---|---|
+|| **—— 1. Thermal interface materials ——**
+| 1 | **Honeywell PTM7950** 50x31mm sheet | 11.05 + 8.49 | [MODDYI](https://www.moddiy.com/products/6061)               | 
+| 1 | **Fehonda 15W/mk thermal pad** 100×100×**2.0** mm | 18.99 | [Ali](https://fr.aliexpress.com/item/1005005899514989.html)  | 
+| 1 | **Fehonda 15W/mk thermal pad** 100×100×**3.0** mm | 21.59 | [Ali](https://fr.aliexpress.com/item/1005005899514989.html)  | 
+|| **—— 2. Deshroud mod ——**
+| 1 | Deshroud mod 2×120mm fans [by Osserva] | 31.14 + 14.10 | [Etsy](https://www.etsy.com/listing/1311068645/)             | 
+| 2 | Arctic P12 Max | home supply | 🏡
+|| **—— 3. Backplate cooling ——**
+| 8 | 40×40×20mm aluminum heatsink | 12.38 |  [Ali](https://www.aliexpress.com/item/1005007090772998.html) | 
+| 1 | Arctic P9 PWM PST | 10.49 | [Amzn](https://www.amazon.fr/-/en/dp/B09VGR175K)             | 
+|| **—— Hardware Mods ——**
+| 50 (6) | M2.5 4mm screws | 1.84 | [Ali](https://www.aliexpress.com/item/1005008841266415.html) | 
+| 100 (6) | nylon washers | 8.99 | [Amzn](https://www.amazon.fr/-/en/dp/B08XWXMN5Y)             | 
+| 1 | Isopropyl alcohol 1L | 7.79 | [Amzn](https://www.amazon.fr/-/en/dp/B07SH9FY7G)             | 
+| 100 (?) | Wipes | 9.39 | [Ali](https://www.aliexpress.com/item/1005001689994595.html) | 
+|| **—— Tools ——**
+| 1 | Polyimide (Kapton) Tape | 9.99 | [Ali](https://www.aliexpress.com/item/1005009367219178.html) | 
+| 1 | Embroidery scissors | 6.09 | [Ali](https://www.aliexpress.com/item/1005010744511928.html) | 
+||| **TOTAL**
+| **1~2** | **RTX 3090 Zotac Complete Thermal Mod** | **172.32** |
 
 > src: https://search.brave.com/search?q=thermal+pads+height+for+rtx+3090+front+and+back&conversation=09100d530fc9b9e982e22c56903df607bbe7&summary=1
 
