@@ -1,8 +1,12 @@
-## RTX 3090: Full Thermal Overhaul
+# RTX 3090<br>Full Thermal Overhaul
 
-> Demonstrated on a Zotac Trinity
+> Demonstrated on a Zotac RTX 3090 Trinity
 
-See [Step-by-step Guide](#-step-by-step-guide) if you already have [all supplies](#-bill-of-materials-summary).
+See [Step-by-step Guide](#_f1d4cae9) if you already have [all supplies](#_39647231).
+
+#### ⚠️ MEASURE first
+
+Start by taking the [BEFORE measurements](#_8d2562db) if you want to measure T° delta (how well the overhaul worked).
 
 ## Overview
 
@@ -30,14 +34,14 @@ Complete thermal mod for Zotac RTX 3090 Trinity:
 
 > [**Honeywell PTM7950**](https://www.honeywell.com.cn/content/dam/honcn/documents/advanced-materials/electrical-materials/thermal-interface-materials/ptm7000-series/PTM7950-TDS-EN%202022.12.7.pdf)
 
-![PTM7950](/img/Honeywell_PTM7950_specs.avif) | ![PTM7950](/img/Honeywell_PTM7950.avif)
+![PTM7950](img/Honeywell_PTM7950_specs.avif) | ![PTM7950](img/Honeywell_PTM7950.avif)
 ---|---
 
 #### VRAM | Thermal pads
 
 > [**Fehonda 15W/mk soft thermal pad**](https://www.fehonda.com/thermal-pad/15w-mk-fehonda-thermal-pad)
 
-![PTM7950](/img/fehonda.webp)
+![PTM7950](img/fehonda.webp)
 
 | Parameters | Unit | Regular | Low permeation Oil | Test standard
 |---|---|---|---|---|
@@ -62,30 +66,33 @@ We completely remove the stock shroud and its three tiny noisy fans, and replace
 
 #### Mod | Fans bracket (3D print)
 
-![heatsink-ext](/img/2619.7.0553.png)
+![heatsink-ext](img/2619.7.0553.png)
 
-![heatsink-ext](/img/2619.7.0553_1.png)
+![heatsink-ext](img/2619.7.0553_1.png)
 
-This fan bracket mod kit allows for the use of **two 120mm x 25mm fans**, with mounting hardware that includes 8x 30mm M4 screws. Includes a **PWM 4-pin fan adapter Y cable** that uses a micro 4-pin connector designed to connect to **the fan headers on the video card**. 
+This fan bracket mod kit allows for the use of **two 120mm x 25mm fans**, with mounting hardware that includes 8x 30mm M4 screws. Includes a **PWM 4-pin fan adapter Y cable** that uses a micro 4-pin connector designed to connect to **the fan headers on the video card**.
 
-![deshroud](/img/il_1588xN.4188446810_4xs8.webp) | ![deshroud](/img/il_1588xN.7603510144_p1te.webp)
+![deshroud](img/il_1588xN.4188446810_4xs8.webp) | ![deshroud](img/il_1588xN.7603510144_p1te.webp)
 ---|---
 
 #### Fans | 2× 120mm
 
 Recommended:
 
-- [**Arctic P12 PWM PST**](https://www.arctic.de/us/P12-PWM-PST/ACFAN00120A)  
+- [**Arctic P12 PWM PST**](https://www.arctic.de/us/P12-PWM-PST/ACFAN00120A)
+
 **Best value**: ~\$**10**, best perf, silent enough but louder than Noctua.
 
-- [**Arctic P12 Pro PST**](https://www.arctic.de/us/P12-Pro-PST/ACFAN00306A) (successor of the P12 Max)  
+- [**Arctic P12 Pro PST**](https://www.arctic.de/us/P12-Pro-PST/ACFAN00306A) (successor of the P12 Max)
+
 **Best performance**: \~\$**12**, best perf, loud at full speed (rather silent until 50\~60% or so)
 
-- [**Noctua NF-A12x25 G2 PWM**](https://www.noctua.at/en/products/nf-a12x25-g2-pwm) | *Note: the SKU [**Sx2-PP**](https://www.noctua.at/en/products/nf-a12x25-g2-pwm-sx2-pp) is a pack of two starting at ~\$65.*  
+- [**Noctua NF-A12x25 G2 PWM**](https://www.noctua.at/en/products/nf-a12x25-g2-pwm) | *Note: the SKU [**Sx2-PP**](https://www.noctua.at/en/products/nf-a12x25-g2-pwm-sx2-pp) is a pack of two starting at ~\$65.*
+
 **Luxury elite**: ~\$**35** (at least!), great perf, lowest noise.
 
 > *"the P12 pro gives you almost Noctua-level performance at medium speeds,  
-> obscene power at its full duty with over 3000 RPM to play with"* — [**Tom's Hardware**](https://www.tomshardware.com/pc-components/case-fans/pc-fan-faceoff-can-arctics-usd7-p12-pro-compete-with-the-usd40-noctua-nf-a12x25-g2)  
+> obscene power at its full duty with over 3000 RPM to play with"* — [**Tom's Hardware**](https://www.tomshardware.com/pc-components/case-fans/pc-fan-faceoff-can-arctics-usd7-p12-pro-compete-with-the-usd40-noctua-nf-a12x25-g2)
 
 My personal experience with such a choice is that you want Noctua for silent 24/7 duty. The point is to bring down what will become the permanent noise level of your room. That's for case fans and CPU, generally. For the GPU, it depends on what kind of workload you're going to put on it:
 
@@ -95,7 +102,7 @@ My personal experience with such a choice is that you want Noctua for silent 24/
 For Arctic SKUs:  
 For daisy-chain capability, take **PST** SKUs.  
 For continuous operation, take the **CO** variants (dual ball bearing: louder but fan lasts longer).  
-You may combine all: [P12 Pro **PST CO**](https://www.arctic.de/us/P12-Pro-PST-CO/ACFAN00312A).  
+You may combine all: [P12 Pro **PST CO**](https://www.arctic.de/us/P12-Pro-PST-CO/ACFAN00312A).
 
 ### ♨️ 3. Backplate Cooling
 
@@ -110,10 +117,11 @@ Optionally, add fan mounting + dust filter.
 
 > [**Extruded Aluminum Heatsink Radiator** with 3M Tape (P9JB)](https://fr.aliexpress.com/item/1005007090772998.html)
 
-| ![heatsink-ext](/img/2619.7.0439.png) | ![heatsink-dims](/img/2619.7.0436.png) |
+| ![heatsink-ext](img/2619.7.0439.png) | ![heatsink-dims](img/2619.7.0436.png) |
 |---|---|
 
 **Mounting method for heatsinks:**
+
 1. Clean backplate with isopropyl alcohol.
 1. Place four heatsinks in a 2x2 grid centered over the VRAM backside area.
 1. Leave 2-3mm gap between each heatsink for airflow.
@@ -132,10 +140,11 @@ Recommended:
 
 See [Fans](#fans) section above for a discussion about choosing 120mm fans. The same applies here, as confirmed by Leo (Brave Search AI).
 
-| ![arctic-p9](/img/arctic-p9.jpg) | ![noctua-nf-a9](/img/noctua-nf-a9-pwm.jpg) |
+| ![arctic-p9](img/arctic-p9.jpg) | ![noctua-nf-a9](img/noctua-nf-a9-pwm.jpg) |
 |---|---|
 
 **Mounting method for fans:**
+
 1. Drill or punch four holes through the backplate (if not pre-drilled) in a 92mm fan mounting pattern (standard 82.5mm screw spacing).
 1. Use M3 screws (flat head, isolated with tape) through backplate → heatsink height → fan hole → nut on top.
 1. Alternatively: use **adhesive fan mount tape** (3M VHB), or **cable zip ties**, to maintain the fan directly against heatsinks — simpler, no drilling.
@@ -202,22 +211,23 @@ We have spare material for another full mod (in 3-5 years) or another GPU.*
 ### Check the deshroud manual 📖
 
 Make sure:
+
 - Can you do it last?
 - What preparations needs to be done to deshroud?
 
 ### Disassemble the GPU 🪛
-    
+
 1. **Cooler**: 6 screws
 
-    ![cooler-screws](/img/2619.7.0337.png)
+    ![cooler-screws](img/2619.7.0337.png)
 
     Unplug 2 fan cables (black, white) + 1 LED cable (black).
 
-    ![cooler-wires](/img/2619.7.0340.png)
+    ![cooler-wires](img/2619.7.0340.png)
     
 2. **Backplate** – 6 screws + 1 LED cable (white).
 
-    ![back-screws](/img/2619.7.0341.png)
+    ![back-screws](img/2619.7.0341.png)
 
 3. Clean all old thermal material (thermal paste and pads) using isopropyl alcohol wipes.
 
@@ -230,7 +240,7 @@ Make sure:
 
 Place on all 12 backside VRAM chips.
 
-![vram-back](/img/2619.7.0343.png)
+![vram-back](img/2619.7.0343.png)
 
 ### Remove pads liner ⚠️
 
@@ -244,25 +254,25 @@ Tighten evenly.
 
 Place on all 12 front VRAM chips + small Junction at the top (near white fan header).
 
-![vram-front](/img/2619.7.0344.png)
+![vram-front](img/2619.7.0344.png)
 
 ### Cut PTM7950 ✂️
 
 Aim for an exact 26mm x 24mm rectangle (slightly larger rather than smaller).
 
-![Cut PTM7950 1](/img/2619.7.0410.png) | ![Cut PTM7950 2](/img/2619.7.0411.png)
+![Cut PTM7950 1](img/2619.7.0410.png) | ![Cut PTM7950 2](img/2619.7.0411.png)
 ---|---
 
 ### Apply PTM7950 on GPU die 📐
 
-![apply-PTM7950-1](/img/2619.7.0402.png) | ![apply-PTM7950-2](/img/2619.7.0402_2.png) | ![apply-PTM7950-3](/img/2619.7.0402_1.png)
+![apply-PTM7950-1](img/2619.7.0402.png) | ![apply-PTM7950-2](img/2619.7.0402_2.png) | ![apply-PTM7950-3](img/2619.7.0402_1.png)
 ---|---|---
-![apply-PTM7950-4](/img/2619.7.0405.png) | ![apply-PTM7950-7](/img/2619.7.0414.png) | ![apply-PTM7950-6](/img/2619.7.0408.png)
+![apply-PTM7950-4](img/2619.7.0405.png) | ![apply-PTM7950-7](img/2619.7.0414.png) | ![apply-PTM7950-6](img/2619.7.0408.png)
 
 ### Consider deshrouding now ❔
 
 - If that makes it easier, do it.
-- Otherwise, do it after reattaching cooler.  
+- Otherwise, do it after reattaching cooler.
 
 See instructions in deshroud kit.
 
@@ -274,14 +284,15 @@ On VRAM thermal pads and GPU die.
 
 - Make sure all plugs are connected.  
 
-    ![plugs](/img/2619.7.0345.png)
+    ![plugs](img/2619.7.0345.png)
 
-- **Place washers**: one nylon washer goes **on the PCB, through the backplate** at each of the 4 screw holes that hold the PCB to the heatsink core.  
+- **Place washers**: one nylon washer goes **on the PCB, through the backplate** at each of the 4 screw holes that hold the PCB to the heatsink core.
+
 This lets screws not bottom out before applying target clamping pressure (30~40 psi).
 
 - **Torque screws evenly in cross-pattern**. Do not overtighten.
 
-    ![cooler-reattach](/img/2619.7.0346.png)
+    ![cooler-reattach](img/2619.7.0346.png)
 
 ### Install deshroud mod 🔩
 
@@ -289,15 +300,15 @@ This lets screws not bottom out before applying target clamping pressure (30~40 
 
 1. Install brackets
 
-    ![deshroud-brackets](/img/il_1588xN.4188462840_k70j.webp)
+![deshroud-brackets](img/il_1588xN.4188462840_k70j.webp)
 
 2. Install fans
 
-    ![deshroud-fans](/img/il_1588xN.4236126167_i9tr.webp)
+![deshroud-fans](img/il_1588xN.4236126167_i9tr.webp)
 
 3. Install cover
 
-    ![deshroud-cover](/img/il_1588xN.4236126215_1c7k.webp)
+![deshroud-cover](img/il_1588xN.4236126215_1c7k.webp)
 
 ### Mount backplate heatsinks 📐
 
@@ -321,7 +332,7 @@ This lets screws not bottom out before applying target clamping pressure (30~40 
 
 ### 📺 RTX 3090 Zotac Trinity
 
-[![Repasting RTX 3090 Zotac Trinity](https://img.youtube.com/vi/VjZfqd2q-iE/maxresdefault.jpg)](https://www.youtube.com/watch?v=VjZfqd2q-iE)   
+[Repasting RTX 3090 Zotac Trinity](https://www.youtube.com/watch?v=VjZfqd2q-iE)
 
 ### 🔗 Honeywell PTM7950
 
@@ -333,15 +344,29 @@ This lets screws not bottom out before applying target clamping pressure (30~40 
 
 ## ✅ Expected Results
 
-Measure before / after / in 6 months.
+Measure:
 
-| Metric | Before (stock) | After (modded) | +6 mo.
+1. immediately **before**
+2. immediately **after**
+3. **6 months** from now
+
+
+Conditions:
+- Before/after should take place in the same environment (room temperature, chassis, airflow, etc); ideally reproduced in 6 months.
+- Use the exact same tests for consistency, or ensure sufficiently long continued operation (an hour or more) to attain max temperatures.
+
+Test used: [[TODO]] (same VM, same measurement script, same workload)
+
+try to log a nice chart so we can see the ramp up/down, spikes, etc.
+
+| Metric (max) | Before (stock) | After (modded) | +6 mo.
 |---|---|---|---|
-| GPU core temp | ?°C | ?°C | ?°C |
-| GPU hotspot | ?°C | ?C | ?°C |
-| VRAM junction | ?°C | ?°C | ?°C |
+| GPU core temp | ? | ? | ? |
+| GPU hotspot | ? | ? | ? |
+| VRAM junction | ? | ? | ? |
 
----
+*All measurements in Celsius degrees (°C).*
+
 
 # Appendix
 
@@ -356,10 +381,12 @@ Measure before / after / in 6 months.
 Thermal pad thickness for the NVIDIA RTX 3090 varies significantly by manufacturer model, with the **Founders Edition** being the most standardized.
 
 ### NVIDIA GeForce RTX 3090 Founders Edition
+
 *   **Front and Back:** **1.5mm** thickness is used uniformly for all VRAM and component pads on both sides.
 *   **Configuration:** Requires three pieces of **80x40x1.5mm** (or 85x45x1.5mm) pads to cover the front and back.
 
 ### Third-Party Models (Custom Thicknesses Required)
+
 For non-FE cards, you must measure specific components, but general guidelines for popular models include:
 
 *   **GIGABYTE Gaming OC 24G:**
