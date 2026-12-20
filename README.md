@@ -81,15 +81,15 @@ Recommended:
 
 - [**Arctic P12 PWM PST**](https://www.arctic.de/us/P12-PWM-PST/ACFAN00120A)
 
-**Best value**: ~\$**10**, best perf, silent enough but louder than Noctua.
+    **Best value**: ~\$**10**, best perf, silent enough but louder than Noctua.
 
 - [**Arctic P12 Pro PST**](https://www.arctic.de/us/P12-Pro-PST/ACFAN00306A) (successor of the P12 Max)
 
-**Best performance**: \~\$**12**, best perf, loud at full speed (rather s_39647231ilent until 50\~60% or so)
+    **Best performance**: \~\$**12**, best perf, loud at full speed (rather silent until 50\~60% or so)
 
 - [**Noctua NF-A12x25 G2 PWM**](https://www.noctua.at/en/products/nf-a12x25-g2-pwm) | *Note: the SKU [**Sx2-PP**](https://www.noctua.at/en/products/nf-a12x25-g2-pwm-sx2-pp) is a pack of two starting at ~\$65.*
 
-**Luxury elite**: ~\$**35** (at least!), great perf, lowest noise.
+    **Luxury elite**: ~\$**35** (at least!), great perf, lowest noise.
 
 > *"the P12 pro gives you almost Noctua-level performance at medium speeds,  
 > obscene power at its full duty with over 3000 RPM to play with"* — [**Tom's Hardware**](https://www.tomshardware.com/pc-components/case-fans/pc-fan-faceoff-can-arctics-usd7-p12-pro-compete-with-the-usd40-noctua-nf-a12x25-g2)
@@ -197,8 +197,6 @@ We have spare material for another full mod (in 3-5 years) or another GPU.*
 
 \* *Except the deshroud 3D print. Depends on brand/SKU for VRAM pads height and die size.*
 
----
-
 ## 👇 Step-by-Step guide
 
 > [!IMPORTANT]
@@ -217,24 +215,49 @@ Make sure:
 
 ### Disassemble the GPU 🪛
 
-1. **Cooler**: 6 screws
+#### 1. Remove cooler
 
-    ![cooler-screws](img/2619.7.0337.png)
 
-    Unplug 2 fan cables (black, white) + 1 LED cable (black).
+Remove 6 screws.
 
-    ![cooler-wires](img/2619.7.0340.png)
-    
-2. **Backplate** – 6 screws + 1 LED cable (white).
 
-    ![back-screws](img/2619.7.0341.png)
+![cooler-screws](img/2619.7.0337.png)
 
-3. Clean all old thermal material (thermal paste and pads) using isopropyl alcohol wipes.
+
+Unplug 2 fan cables (black, white) + 1 LED cable (black).
+
+
+![cooler-wires](img/2619.7.0340.png)
+
+#### 2. Remove backplate 
+
+
+Remove 6 screws + 1 LED cable (white).
+
+
+![back-screws](img/2619.7.0341.png)
+
+
+#### 3. Remove thermal material
+
+Remove thermal paste and pads using isopropyl alcohol wipes.
+
+### Consider deshrouding now ❔
+
+- If that makes it easier, do it. Cooler is free and detached.
+- Otherwise, do it at the end after reattaching cooler.
+
+See instructions in deshroud kit.
 
 ### Cut VRAM pads ✂️
 
-- 24 pieces total (12x front 2.0mm, 12x back 3.0mm), each 12mm x 12mm 
-- Alternatively, simpler: four **strips** on each side, 8 pieces total: 2x ( 4x 4x 3x 1x )
+The size of VRAM chips is **12mm x 12mm**.
+
+- 24 pieces total (12x front 2.0mm, 12x back 3.0mm), each 12mm x 12mm
+
+- Alternatively, simpler: four 12mm-wide **strips** on each side, 8 pieces total: 2x ( 4x 4x 3x 1x ).
+
+    Measure the length of each stripe first, should be about 2×50mm (up from 48), 1×38mm (up from 36), and 1×12mm.
 
 ### Apply back VRAM pads 📐
 
@@ -268,13 +291,6 @@ Aim for an exact 26mm x 24mm rectangle (slightly larger rather than smaller).
 ![apply-PTM7950-1](img/2619.7.0402.png) | ![apply-PTM7950-2](img/2619.7.0402_2.png) | ![apply-PTM7950-3](img/2619.7.0402_1.png)
 ---|---|---
 ![apply-PTM7950-4](img/2619.7.0405.png) | ![apply-PTM7950-7](img/2619.7.0414.png) | ![apply-PTM7950-6](img/2619.7.0408.png)
-
-### Consider deshrouding now ❔
-
-- If that makes it easier, do it.
-- Otherwise, do it after reattaching cooler.
-
-See instructions in deshroud kit.
 
 ### Remove liners ⚠️
 
